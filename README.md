@@ -22,6 +22,7 @@ decision-making come together.
 | **Predicting Pit Stops: A Data-Driven Look at Formula 1 Strategy** | A classification project predicting whether a Formula 1 driver will pit on the next lap using tire life, race progress, degradation, lap-time changes, and position changes. | [View report](FinalProject-copy%20copy.html) |
 | **Wrangling the 2026 Winter Olympics Data** | A data wrangling and visualization project using Olympic schedule data to compare sports, venues, and event duration. | [View report](Project3.html) |
 | **Exploring Data Quality with visdat** | A visual data diagnostics project using the `visdat` package and `nycflights13` data to inspect structure, missingness, and data types. | [View report](Project1.html) |
+| **Does Movie Length Matter?** |  A statistical analysis of audience ratings among Oscar Best Picture nominees using multiple linear regression, interaction modeling, one-way ANOVA, and Tukey’s post-hoc test to investigate the relationships between film duration, release year, genre, and audience ratings. | [View report](Project4.html) |
 
 ## Skills
 
